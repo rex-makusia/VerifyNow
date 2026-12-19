@@ -17,3 +17,9 @@ def health_check():
     return {
         "status": "healthy"
     }
+
+@app.get("/api/message")
+def get_message():
+    return {
+        "message": "Hello React! This message comes from the FastAPI."
+    }
